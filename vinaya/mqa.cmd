@@ -6,7 +6,7 @@ node dir.js
 
 git add .
 @REM  git commit -am "Hong Kong JY"
-git commit -am "update my Sila QA"
+git commit -am "add MD Tipitaka_History"
 
 git push
 git push --tags
